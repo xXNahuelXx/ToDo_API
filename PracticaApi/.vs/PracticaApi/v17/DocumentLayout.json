@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|f:\\code\\visual repo\\todo_api\\practicaapi\\practicaapi\\repository\\tarearepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|solutionrelative:practicaapi\\repository\\tarearepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|f:\\code\\visual repo\\todo_api\\practicaapi\\practicaapi\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|solutionrelative:practicaapi\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|f:\\code\\visual repo\\todo_api\\practicaapi\\practicaapi\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|solutionrelative:practicaapi\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|f:\\code\\visual repo\\todo_api\\practicaapi\\practicaapi\\service\\tareaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B114D0A-59C5-4C4D-AA8E-53F6A6B27450}|PracticaApi\\PracticaApi.csproj|solutionrelative:practicaapi\\service\\tareaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Models\\Tarea.cs",
+              "RelativeDocumentMoniker": "PracticaApi\\Models\\Tarea.cs",
+              "ToolTip": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Models\\Tarea.cs",
+              "RelativeToolTip": "PracticaApi\\Models\\Tarea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:45:20.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToDoController.cs",
+              "DocumentMoniker": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Controllers\\ToDoController.cs",
+              "RelativeDocumentMoniker": "PracticaApi\\Controllers\\ToDoController.cs",
+              "ToolTip": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Controllers\\ToDoController.cs",
+              "RelativeToolTip": "PracticaApi\\Controllers\\ToDoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T02:45:00.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TareaService.cs",
+              "DocumentMoniker": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Service\\TareaService.cs",
+              "RelativeDocumentMoniker": "PracticaApi\\Service\\TareaService.cs",
+              "ToolTip": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Service\\TareaService.cs",
+              "RelativeToolTip": "PracticaApi\\Service\\TareaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:27:20.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TareaRepository.cs",
+              "DocumentMoniker": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Repository\\TareaRepository.cs",
+              "RelativeDocumentMoniker": "PracticaApi\\Repository\\TareaRepository.cs",
+              "ToolTip": "F:\\Code\\Visual Repo\\ToDo_API\\PracticaApi\\PracticaApi\\Repository\\TareaRepository.cs",
+              "RelativeToolTip": "PracticaApi\\Repository\\TareaRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:28:28.744Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
